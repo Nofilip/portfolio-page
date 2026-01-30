@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2"
+  }
+}
